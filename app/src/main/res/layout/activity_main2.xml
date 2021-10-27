@@ -62,6 +62,7 @@
             android:layout_marginRight="50dp"
             android:gravity="center"
             android:textSize="18dp"
+            android:textColor="@color/black"
             android:textStyle="bold" />
 
 
@@ -86,6 +87,7 @@
                 android:maxLength="1"
                 android:textSize="24dp"
                 android:textStyle="bold"
+                android:textColor="@color/black"
                 tools:ignore="TouchTargetSizeCheck,SpeakableTextPresentCheck" />
 
             <EditText
@@ -104,6 +106,7 @@
                 android:maxLength="1"
                 android:textSize="24dp"
                 android:textStyle="bold"
+                android:textColor="@color/black"
                 tools:ignore="SpeakableTextPresentCheck,TouchTargetSizeCheck" />
 
             <EditText
@@ -122,6 +125,7 @@
                 android:maxLength="1"
                 android:textSize="24dp"
                 android:textStyle="bold"
+                android:textColor="@color/black"
                 tools:ignore="SpeakableTextPresentCheck,TouchTargetSizeCheck" />
 
             <EditText
@@ -140,6 +144,7 @@
                 android:maxLength="1"
                 android:textSize="24dp"
                 android:textStyle="bold"
+                android:textColor="@color/black"
                 tools:ignore="TouchTargetSizeCheck,SpeakableTextPresentCheck" />
 
             <EditText
@@ -158,6 +163,7 @@
                 android:maxLength="1"
                 android:textSize="24dp"
                 android:textStyle="bold"
+                android:textColor="@color/black"
                 tools:ignore="TouchTargetSizeCheck,SpeakableTextPresentCheck" />
 
             <EditText
@@ -176,6 +182,7 @@
                 android:maxLength="1"
                 android:textSize="24dp"
                 android:textStyle="bold"
+                android:textColor="@color/black"
                 tools:ignore="SpeakableTextPresentCheck,TouchTargetSizeCheck" />
 
 

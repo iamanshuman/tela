@@ -3,7 +3,14 @@
   <component name="DesignSurface">
     <option name="filePathToZoomLevelMap">
       <map>
+        <entry key="..\:/Users/Anuj/AndroidStudioProjects/clash1/clash/app/src/main/res/drawable/butback.xml" value="0.22552083333333334" />
+        <entry key="..\:/Users/Anuj/AndroidStudioProjects/clash1/clash/app/src/main/res/drawable/gmailogin.xml" value="0.22552083333333334" />
+        <entry key="..\:/Users/Anuj/AndroidStudioProjects/clash1/clash/app/src/main/res/layout/activity_dashboard.xml" value="0.209375" />
+        <entry key="..\:/Users/Anuj/AndroidStudioProjects/clash1/clash/app/src/main/res/layout/activity_main.xml" value="0.209375" />
+        <entry key="..\:/Users/Anuj/AndroidStudioProjects/clash1/clash/app/src/main/res/layout/activity_main2.xml" value="0.18" />
         <entry key="..\:/Users/Anuj/AndroidStudioProjects/clash1/clash/app/src/main/res/layout/activity_mainpage.xml" value="0.209375" />
+        <entry key="..\:/Users/Anuj/AndroidStudioProjects/clash1/clash/app/src/main/res/layout/activity_newlogin.xml" value="0.18" />
+        <entry key="..\:/Users/Anuj/AndroidStudioProjects/clash1/clash/app/src/main/res/layout/activity_otppage2.xml" value="0.209375" />
       </map>
     </option>
   </component>

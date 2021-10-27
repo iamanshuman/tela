@@ -99,6 +99,7 @@
             android:background="@drawable/gmailogin"
             android:backgroundTint="@color/white"
             android:layout_height="50dp"
+
             android:text="Login" />
 
 
@@ -136,8 +137,7 @@
                 android:layout_marginLeft="105dp"
                 android:layout_marginTop="90dp"
                 android:layout_marginRight="10dp"
-                android:background="@drawable/googlepreview"
-                />
+                android:background="@drawable/googlepreview" />
 
             <Button
                 android:id="@+id/fbbutton07"

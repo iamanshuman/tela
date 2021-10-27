@@ -30,7 +30,7 @@ public class MainActivity2 extends AppCompatActivity {
     EditText inputnumber1,inputnumber2,inputnumber3,inputnumber4,inputnumber5,inputnumber6;
     Button button6;
     String getotpback;
-
+    public String number;
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -49,11 +49,11 @@ public class MainActivity2 extends AppCompatActivity {
 
 
         TextView textView9 = findViewById(R.id.textView9);
-        textView9.setText(String.format(
+        number = getIntent().getStringExtra("mobile");
+        textView9.setText(
+                "+91 " + number
 
-                "+91-s%",getIntent().getStringArrayExtra("mobile")
-
-        ));
+        );
 
         getotpback = getIntent().getStringExtra("fillotp");
 
