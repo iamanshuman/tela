@@ -51,7 +51,9 @@ public class MainActivity2 extends AppCompatActivity {
         TextView textView9 = findViewById(R.id.textView9);
         number = getIntent().getStringExtra("mobile");
         textView9.setText(
+
                 "+91 " + number
+
 
         );
 
